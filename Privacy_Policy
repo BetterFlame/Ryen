@@ -1,0 +1,99 @@
+Ryen Security - Privacy Policy
+
+Last Updated: November 29, 2026
+
+This Privacy Policy explains how Ryen Security ("the Bot") collects, uses, stores, and protects information when you use the Bot on Discord.
+
+By using Ryen Security, you acknowledge this Privacy Policy.
+
+1. Information We Collect
+
+Ryen Security may collect and store the following information when necessary to provide its features:
+
+- Discord User IDs: To identify users when processing commands and moderation actions.
+- Discord Server IDs: To identify servers and maintain server-specific configurations.
+- Server Settings: Security configurations, moderation preferences, and enabled features.
+- Moderation Records: Information about moderation actions performed through the Bot.
+- Security Logs: Records of relevant security events, including suspicious activity and protection triggers.
+- Command Information: Limited command usage data required for Bot functionality.
+
+We do not intentionally collect personal information that is unnecessary for the Bot's operation.
+
+2. How We Use Information
+
+Collected information may be used to:
+
+- Provide security and moderation features.
+- Maintain server configurations.
+- Detect suspicious activities.
+- Record moderation and security events.
+- Improve Bot performance and reliability.
+- Troubleshoot errors and technical issues.
+- Prevent abuse and unauthorized use of the Bot.
+
+3. Data Storage and Security
+
+We take reasonable measures to protect stored information against unauthorized access, modification, disclosure, or destruction.
+
+However, no online service can guarantee absolute data security.
+
+Access to stored information is limited to authorized individuals who need it to maintain the Bot.
+
+4. Data Sharing
+
+Ryen Security does not sell users' personal information.
+
+Information may be processed or shared when:
+
+- Required to operate the Bot.
+- Necessary for technical infrastructure or hosting.
+- Required by applicable law.
+- Necessary to protect the Bot, its users, or its infrastructure.
+
+We do not intentionally disclose private server information to unauthorized individuals.
+
+5. Data Retention
+
+Information is retained only for as long as reasonably necessary to provide the Bot's functionality, maintain security records, and meet applicable obligations.
+
+Certain logs or records may be removed periodically or when they are no longer needed.
+
+6. Third-Party Services
+
+Ryen Security operates through Discord and may rely on third-party hosting or infrastructure providers.
+
+Your use of Discord is also subject to Discord's own Privacy Policy and Terms of Service.
+
+We are not responsible for the privacy practices of independent third-party services.
+
+7. User Rights and Data Requests
+
+Users and server owners may request information about data associated with their Discord accounts or servers.
+
+Requests for data access, correction, or deletion may be reviewed by the development team.
+
+Some information may need to be retained for security, technical, or legal reasons.
+
+8. Children's Privacy
+
+Ryen Security is not specifically designed to collect personal information from children. We do not knowingly collect unnecessary personal information from children.
+
+9. Changes to This Privacy Policy
+
+We reserve the right to update this Privacy Policy when necessary.
+
+Any changes will be reflected in the updated version published in the official Ryen repository or website.
+
+Continued use of Ryen Security after updates means you acknowledge the revised policy.
+
+10. Contact
+
+For privacy-related inquiries, contact the Ryen development team through the project's designated communication channels.
+
+---
+
+Project: Ryen
+
+Developer: Flame
+
+© 2026 Ryen. All Rights Reserved.
